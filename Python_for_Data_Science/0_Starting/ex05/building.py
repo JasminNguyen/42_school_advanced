@@ -42,6 +42,7 @@ def main():
     except KeyboardInterrupt:
         print("\nInput interrupted.")
 
+
 # main guard
 if __name__ == "__main__":
     main()
