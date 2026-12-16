@@ -15,10 +15,11 @@ def filter_string(text: str, number: int) -> list:
 
     words = text.split()
     # filter(function, what to filter)
+    # returns iterator whose vals are not stored in mem, but on demand
     # lambda <parameter>: <expression to evaluate> return bool here
-    result_obj = filter(lambda word: len(word) > number, words)
+    result_iterator = filter(lambda word: len(word) > number, words)
     # list comprehension, example: [i*i for i in numbers]
-    result = [word for word in result_obj]
+    result = [word for word in result_iterator]
     return result
 
 
